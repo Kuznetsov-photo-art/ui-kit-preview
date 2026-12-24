@@ -1,1 +1,244 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>UI kit preview</title></head><body style="font:16px system-ui;margin:40px">Скоро здесь будет предпросмотр</body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta name="robots" content="noindex, nofollow">
+    <meta charset="utf-8" />
+
+    <title>storybook - Storybook</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    
+    <style>
+      @font-face {
+        font-family: 'Nunito Sans';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('./sb-common-assets/nunito-sans-regular.woff2') format('woff2');
+      }
+
+      @font-face {
+        font-family: 'Nunito Sans';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url('./sb-common-assets/nunito-sans-italic.woff2') format('woff2');
+      }
+
+      @font-face {
+        font-family: 'Nunito Sans';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url('./sb-common-assets/nunito-sans-bold.woff2') format('woff2');
+      }
+
+      @font-face {
+        font-family: 'Nunito Sans';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url('./sb-common-assets/nunito-sans-bold-italic.woff2') format('woff2');
+      }
+    </style>
+
+    <link href="./sb-manager/runtime.js" rel="modulepreload" />
+
+    
+    <link href="./sb-addons/storybook-core-server-presets-0/common-manager-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/a11y-1/manager-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/themes-2/manager-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/pseudo-states-3/manager-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/docs-4/manager-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/designs-5/register-panel-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/storybook-6/manager-bundle.js" rel="modulepreload" />
+      <style>
+  @font-face {
+    font-family: 'Inter';
+    font-display: swap;
+    font-weight: 100 900;
+    src: url('fonts/inter-cyrillic-wght-normal.woff2')
+      format('woff2-variations');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  @font-face {
+    font-family: 'Inter';
+    font-display: swap;
+    font-weight: 100 900;
+    src: url('fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+2191,
+      U+2193, U+2212;
+  }
+  /* The sidebar is a card with a thin border */
+  #storybook-sidebar-region {
+    inset: 8px;
+    width: auto;
+    height: auto;
+    border: 1px solid #e0e0e3;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #f5f5f5;
+  }
+  #storybook-explorer-tree .sidebar-subheading > button:first-child {
+    font:
+      600 12px/16px 'Inter',
+      system-ui,
+      sans-serif;
+    letter-spacing: 0.02em;
+    color: #18181b;
+  }
+  #storybook-explorer-tree .sidebar-item {
+    border-radius: 12px;
+  }
+  #storybook-explorer-tree .sidebar-item > :is(a, button) {
+    font:
+      400 14px/20px 'Inter',
+      system-ui,
+      sans-serif;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    color: #18181b;
+  }
+  #storybook-explorer-tree .sidebar-item:hover {
+    background: #ebebec;
+  }
+  #storybook-explorer-tree .sidebar-item[data-selected='true'] {
+    background: #dededf;
+  }
+  #storybook-explorer-tree
+    .sidebar-item[data-selected='true']
+    > :is(a, button) {
+    font-weight: 500;
+  }
+  /* One quiet colour for all the icons */
+  #storybook-explorer-tree .sidebar-item svg {
+    color: #6f6f78;
+  }
+  #storybook-sidebar-region .search-field {
+    background: #ffffff;
+    border-radius: 12px;
+  }
+  /* Opened inside the design base: it has its own title and brand */
+  .embedded .sidebar-header {
+    display: none;
+  }
+</style>
+<script>
+  if (window.self !== window.top)
+    document.documentElement.classList.add('embedded');
+</script>
+ 
+
+    <style>
+      #storybook-root[hidden] {
+        display: none !important;
+      }
+    </style>
+
+    
+  </head>
+  <body>
+    <div id="root"></div>
+
+    
+    <script>
+      
+        
+          window['FEATURES'] = {
+  "actions": true,
+  "argTypeTargetsV7": true,
+  "babelRemoveBugfixes": false,
+  "backgrounds": true,
+  "changeDetection": true,
+  "componentsManifest": true,
+  "controls": true,
+  "disallowImplicitActionsInRenderV8": true,
+  "highlight": true,
+  "interactions": true,
+  "legacyDecoratorFileOrder": false,
+  "measure": true,
+  "outline": true,
+  "menuOnboardingChecklist": true,
+  "sidebarOnboardingChecklist": true,
+  "viewport": true
+};
+        
+      
+        
+          window['REFS'] = {};
+        
+      
+        
+          window['LOGLEVEL'] = "info";
+        
+      
+        
+          window['DOCS_OPTIONS'] = {
+  "defaultName": "Docs"
+};
+        
+      
+        
+          window['CONFIG_TYPE'] = "PRODUCTION";
+        
+      
+        
+          window['DOCGEN_STORY_PREPARED'] = false;
+        
+      
+        
+      
+        
+      
+        
+          window['TAGS_OPTIONS'] = {};
+        
+      
+        
+          window['STORYBOOK_BUILDER'] = "webpack5";
+        
+      
+        
+          window['STORYBOOK_FRAMEWORK'] = "nextjs";
+        
+      
+        
+          window['STORYBOOK_RENDERER'] = "react";
+        
+      
+        
+      
+    </script>
+    
+
+    <script type="module">
+      import './sb-manager/globals-runtime.js';
+
+      
+        import './sb-addons/storybook-core-server-presets-0/common-manager-bundle.js';
+      
+        import './sb-addons/a11y-1/manager-bundle.js';
+      
+        import './sb-addons/themes-2/manager-bundle.js';
+      
+        import './sb-addons/pseudo-states-3/manager-bundle.js';
+      
+        import './sb-addons/docs-4/manager-bundle.js';
+      
+        import './sb-addons/designs-5/register-panel-bundle.js';
+      
+        import './sb-addons/storybook-6/manager-bundle.js';
+      
+
+      import './sb-manager/runtime.js';
+    </script>
+  </body>
+</html>

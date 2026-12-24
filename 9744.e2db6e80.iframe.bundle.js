@@ -1,0 +1,2 @@
+(self.webpackChunktrading_diary_frontend=self.webpackChunktrading_diary_frontend||[]).push([[9744],{"../node_modules/.pnpm/jszip@3.10.1/node_modules/jszip/dist sync recursive"(module){function webpackEmptyContext(req){var e=new Error("Cannot find module '"+req+"'");throw e.code="MODULE_NOT_FOUND",e}webpackEmptyContext.keys=()=>[],webpackEmptyContext.resolve=webpackEmptyContext,webpackEmptyContext.id="../node_modules/.pnpm/jszip@3.10.1/node_modules/jszip/dist sync recursive",module.exports=webpackEmptyContext}}]);
+//# sourceMappingURL=9744.e2db6e80.iframe.bundle.js.map
